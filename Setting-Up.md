@@ -33,7 +33,7 @@ In the `/db/login.json` file, change `admin` from `false` to `true` to make your
 
 (Note: You will have to log out and log back in for the changes to apply.)
 
-Go to the `config.php` file and change the settings to your liking (BUG: adminEnabled currently does not work.)
+Go to the `config.php` file and change the settings to your liking (Bug: adminEnabled currently does not work.)
 
 If you want to install a custom theme, see the [Custom Themes](https://github.com/BreadTeleporter/PHPSocial/wiki/Custom-Themes) page.
 
