@@ -36,17 +36,17 @@ Make sure to pick a secure password.
 
 ## Creating an admin account (pre-1.2.3)
 
+Note: This section is for releases 1.2.2 and earlier, 1.2.3 and later include a setup guide that will do this step for you.
+
 Create an account (pick a secure password as this will be the admin account)
 
 In the `/db/login.json` file, change `admin` from `false` to `true` to make your account an administrator.
 
-(Note: In future releases there may be a setup guide to make this step easier.)
-
-(Note: You will have to log out and log back in for the changes to apply.)
+Note: You will have to log out and log back in for the changes to apply.
 
 ## Configuring
 
-Go to the `config.php` file and change the settings to your liking (Bug: adminEnabled currently does not work. (Fixed in 1.2.1))
+Go to the `config.php` file and change the settings to your liking
 
 If you want to install a custom theme, see the [Custom Themes](https://github.com/BreadTeleporter/PHPSocial/wiki/Custom-Themes) page.
 
