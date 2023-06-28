@@ -30,6 +30,8 @@ location ~ \.php$ {
 
 ## Creating an admin account
 
+Note: Make sure to chown the PHPSocial folder to www-data otherwise setup will not work.
+
 Go to your servers IP, you should see the setup page.
 
 Make sure to pick a secure password.
